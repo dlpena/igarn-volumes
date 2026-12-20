@@ -1,4 +1,4 @@
-"""Lê o painel do IGARN e envia igarn.json ao GitHub. Pode rodar atrasado ou duas vezes: sem mudança, nada é enviado."""
+"""Lê o painel do IGARN e envia igarn.json ao GitHub, com a hora da leitura. Pode rodar atrasado ou duas vezes no dia."""
 import subprocess
 import sys
 from pathlib import Path
