@@ -1,5 +1,5 @@
 """Lê o painel do IGARN e envia igarn.json ao GitHub, com a hora da leitura. Pode rodar atrasado ou duas vezes no dia.
-Tarefa diária do Windows: pyw -3 atualiza.py. O registro fica em atualiza.log; com falha, termina com código 1 e o agendador tenta de novo."""
+Tarefa diária do Windows: pyw -3 atualiza.py. O registro fica em atualiza.log; com falha, termina com código 1, que aparece no Agendador. A leitura tenta três vezes antes de desistir."""
 import subprocess
 import sys
 from datetime import datetime
