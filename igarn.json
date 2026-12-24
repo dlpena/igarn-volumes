@@ -1,425 +1,425 @@
 {
  "fonte": "IGARN (RN), painel GeoSIG, https://geosig.igarn.rn.gov.br",
- "lido_em": "2026-12-23 07:00",
- "tabela": "2026-12-15",
+ "lido_em": "2026-12-24 07:00",
+ "tabela": "2026-12-22",
  "acudes": [
   {
    "nome": "25 DE MARCO",
-   "data": "2026-12-15",
-   "volume_m3": 116224,
-   "volume_pct": 2.4613
+   "data": "2026-12-22",
+   "volume_m3": 107848,
+   "volume_pct": 2.2839
   },
   {
    "nome": "ALECRIM",
-   "data": "2026-12-15",
-   "volume_m3": 68930,
-   "volume_pct": 0.9847
+   "data": "2026-12-22",
+   "volume_m3": 28930,
+   "volume_pct": 0.4133
   },
   {
    "nome": "ANTAS",
-   "data": "2026-12-15",
-   "volume_m3": 1322240,
-   "volume_pct": 56.6469
+   "data": "2026-12-22",
+   "volume_m3": 1286030,
+   "volume_pct": 55.0956
   },
   {
    "nome": "APANHA PEIXE",
-   "data": "2026-12-15",
-   "volume_m3": 5150000,
-   "volume_pct": 51.5
+   "data": "2026-12-22",
+   "volume_m3": 4800000,
+   "volume_pct": 48.0
   },
   {
    "nome": "ARAPUA",
-   "data": "2026-12-15",
-   "volume_m3": 4295000,
-   "volume_pct": 100.0
+   "data": "2026-12-22",
+   "volume_m3": 3914900,
+   "volume_pct": 91.1502
   },
   {
    "nome": "BELDROEGA",
-   "data": "2026-12-15",
-   "volume_m3": 4046726,
-   "volume_pct": 50.223
+   "data": "2026-12-22",
+   "volume_m3": 3943296,
+   "volume_pct": 48.9393
   },
   {
    "nome": "BONITO II",
-   "data": "2026-12-15",
-   "volume_m3": 3862225,
-   "volume_pct": 35.5474
+   "data": "2026-12-22",
+   "volume_m3": 3778356,
+   "volume_pct": 34.7755
   },
   {
    "nome": "BOQUEIRAO DE ANGICOS",
-   "data": "2026-12-15",
-   "volume_m3": 5486463,
-   "volume_pct": 34.2512
+   "data": "2026-12-22",
+   "volume_m3": 5284650,
+   "volume_pct": 32.9913
   },
   {
    "nome": "BOQUEIRAO DE PARELHAS",
-   "data": "2026-12-15",
-   "volume_m3": 4550122,
-   "volume_pct": 5.3662
+   "data": "2026-12-22",
+   "volume_m3": 4416243,
+   "volume_pct": 5.2083
   },
   {
    "nome": "BREJO",
-   "data": "2026-12-15",
-   "volume_m3": 3775135,
-   "volume_pct": 58.5242
+   "data": "2026-12-22",
+   "volume_m3": 3694596,
+   "volume_pct": 57.2756
   },
   {
    "nome": "CALDEIRAO DE PARELHAS",
-   "data": "2026-12-15",
-   "volume_m3": 457603,
-   "volume_pct": 4.9096
+   "data": "2026-12-22",
+   "volume_m3": 434689,
+   "volume_pct": 4.6637
   },
   {
    "nome": "CAMPO GRANDE",
-   "data": "2026-12-15",
-   "volume_m3": 18650394,
-   "volume_pct": 80.5995
+   "data": "2026-12-22",
+   "volume_m3": 18423633,
+   "volume_pct": 79.6195
   },
   {
    "nome": "CARNAUBA",
-   "data": "2026-12-15",
-   "volume_m3": 6737575,
-   "volume_pct": 26.2051
+   "data": "2026-12-22",
+   "volume_m3": 6589000,
+   "volume_pct": 25.6273
   },
   {
    "nome": "CORREDOR",
-   "data": "2026-12-15",
-   "volume_m3": 2868472,
-   "volume_pct": 61.7806
+   "data": "2026-12-22",
+   "volume_m3": 2779745,
+   "volume_pct": 59.8696
   },
   {
    "nome": "CRUZETA",
-   "data": "2026-12-15",
-   "volume_m3": 4363247,
-   "volume_pct": 18.5309
+   "data": "2026-12-22",
+   "volume_m3": 4189298,
+   "volume_pct": 17.7922
   },
   {
    "nome": "CURRAES",
-   "data": "2026-12-15",
-   "volume_m3": 2512200,
-   "volume_pct": 62.5019
+   "data": "2026-12-22",
+   "volume_m3": 2436840,
+   "volume_pct": 60.627
   },
   {
    "nome": "CURRAIS NOVOS",
-   "data": "2026-12-15",
-   "volume_m3": 221345,
-   "volume_pct": 5.802
+   "data": "2026-12-22",
+   "volume_m3": 5154,
+   "volume_pct": 0.1351
   },
   {
    "nome": "DINAMARCA",
-   "data": "2026-12-15",
-   "volume_m3": 983916,
-   "volume_pct": 36.1146
+   "data": "2026-12-22",
+   "volume_m3": 883983,
+   "volume_pct": 32.4466
   },
   {
    "nome": "DOURADO",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 1125,
    "volume_pct": 0.0109
   },
   {
    "nome": "ENCANTO",
-   "data": "2026-12-15",
-   "volume_m3": 3585390,
-   "volume_pct": 69.0489
+   "data": "2026-12-22",
+   "volume_m3": 3513473,
+   "volume_pct": 67.6639
   },
   {
    "nome": "ENG ARMANDO RIBEIRO GONCALVES",
-   "data": "2026-12-15",
-   "volume_m3": 849770481,
-   "volume_pct": 35.809
+   "data": "2026-12-22",
+   "volume_m3": 860286555,
+   "volume_pct": 36.2521
   },
   {
    "nome": "ESGUICHO",
-   "data": "2026-12-15",
-   "volume_m3": 744364,
-   "volume_pct": 2.6644
+   "data": "2026-12-22",
+   "volume_m3": 711611,
+   "volume_pct": 2.5472
   },
   {
    "nome": "FLECHAS",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 8949675,
    "volume_pct": 100.0
   },
   {
    "nome": "GANGORRA",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 6200000,
    "volume_pct": 62.0
   },
   {
    "nome": "INHARE",
-   "data": "2026-12-15",
-   "volume_m3": 7795600,
-   "volume_pct": 44.2932
+   "data": "2026-12-22",
+   "volume_m3": 7679600,
+   "volume_pct": 43.6341
   },
   {
    "nome": "INSPETORIA",
-   "data": "2026-12-15",
-   "volume_m3": 1032641,
-   "volume_pct": 33.3635
+   "data": "2026-12-22",
+   "volume_m3": 978770,
+   "volume_pct": 31.623
   },
   {
    "nome": "ITANS",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 174916,
    "volume_pct": 0.2305
   },
   {
    "nome": "JAPI II",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 8788703,
    "volume_pct": 42.5624
   },
   {
    "nome": "JESUS MARIA JOSE",
-   "data": "2026-12-15",
-   "volume_m3": 36895,
-   "volume_pct": 0.3828
+   "data": "2026-12-22",
+   "volume_m3": 31190,
+   "volume_pct": 0.3236
   },
   {
    "nome": "LAGOA DE BOQUEIRAO",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 10246764,
    "volume_pct": 92.5232
   },
   {
    "nome": "LAGOA DE PIUM",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 4082136,
    "volume_pct": 100.0
   },
   {
    "nome": "LAGOA DO BONFIM",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 54084416,
    "volume_pct": 64.1813
   },
   {
    "nome": "LAGOA DO JIQUI",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 432034,
    "volume_pct": 100.0
   },
   {
    "nome": "LAGOA EXTREMOZ",
-   "data": "2026-12-15",
-   "volume_m3": 8980944,
-   "volume_pct": 81.5003
+   "data": "2026-12-22",
+   "volume_m3": 8908138,
+   "volume_pct": 80.8396
   },
   {
    "nome": "LAURO MAIA",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 0,
    "volume_pct": 0
   },
   {
    "nome": "LUCRECIA",
-   "data": "2026-12-15",
-   "volume_m3": 8815279,
-   "volume_pct": 35.6107
+   "data": "2026-12-22",
+   "volume_m3": 8661562,
+   "volume_pct": 34.9897
   },
   {
    "nome": "LULU PINTO",
-   "data": "2026-12-15",
-   "volume_m3": 266109,
-   "volume_pct": 15.8959
+   "data": "2026-12-22",
+   "volume_m3": 257701,
+   "volume_pct": 15.3937
   },
   {
    "nome": "MALHADA VERMELHA",
-   "data": "2026-12-15",
-   "volume_m3": 3873615,
-   "volume_pct": 51.3914
+   "data": "2026-12-22",
+   "volume_m3": 3762214,
+   "volume_pct": 49.9134
   },
   {
    "nome": "MARCELINO VIEIRA",
-   "data": "2026-12-15",
-   "volume_m3": 7171613,
-   "volume_pct": 64.0315
+   "data": "2026-12-22",
+   "volume_m3": 7025475,
+   "volume_pct": 62.7268
   },
   {
    "nome": "MARECHAL DUTRA",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 11843303,
    "volume_pct": 26.6612
   },
   {
    "nome": "MENDUBIM",
-   "data": "2026-12-15",
-   "volume_m3": 46060936,
-   "volume_pct": 59.3567
+   "data": "2026-12-22",
+   "volume_m3": 45510584,
+   "volume_pct": 58.6475
   },
   {
    "nome": "MORCEGO",
-   "data": "2026-12-15",
-   "volume_m3": 3703102,
-   "volume_pct": 55.2015
+   "data": "2026-12-22",
+   "volume_m3": 3607500,
+   "volume_pct": 53.7764
   },
   {
    "nome": "MUNDO NOVO",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 38100,
    "volume_pct": 1.0583
   },
   {
    "nome": "NOVO ANGICOS",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 2461350,
    "volume_pct": 57.9815
   },
   {
    "nome": "OITICICA",
-   "data": "2026-12-15",
-   "volume_m3": 407147519,
-   "volume_pct": 54.8249
+   "data": "2026-12-22",
+   "volume_m3": 383992838,
+   "volume_pct": 51.707
   },
   {
    "nome": "PASSAGEM",
-   "data": "2026-12-15",
-   "volume_m3": 5442233,
-   "volume_pct": 65.7761
+   "data": "2026-12-22",
+   "volume_m3": 5360473,
+   "volume_pct": 64.7879
   },
   {
    "nome": "PASSAGEM DAS TRAIRAS",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 17210,
    "volume_pct": 0.0346
   },
   {
    "nome": "PATAXO",
-   "data": "2026-12-15",
-   "volume_m3": 2176700,
-   "volume_pct": 14.4945
+   "data": "2026-12-22",
+   "volume_m3": 2096620,
+   "volume_pct": 13.9613
   },
   {
    "nome": "PAU DOS FERROS",
-   "data": "2026-12-15",
-   "volume_m3": 23911694,
-   "volume_pct": 43.5979
+   "data": "2026-12-22",
+   "volume_m3": 23500358,
+   "volume_pct": 42.8479
   },
   {
    "nome": "PILOES",
-   "data": "2026-12-15",
-   "volume_m3": 928513,
-   "volume_pct": 15.7325
+   "data": "2026-12-22",
+   "volume_m3": 908933,
+   "volume_pct": 15.4007
   },
   {
    "nome": "PINGA",
-   "data": "2026-12-15",
-   "volume_m3": 2732147,
-   "volume_pct": 69.1226
+   "data": "2026-12-22",
+   "volume_m3": 2692349,
+   "volume_pct": 68.1157
   },
   {
    "nome": "POCO BRANCO",
-   "data": "2026-12-15",
-   "volume_m3": 71896894,
-   "volume_pct": 52.8654
+   "data": "2026-12-22",
+   "volume_m3": 71266839,
+   "volume_pct": 52.4021
   },
   {
    "nome": "RIACHAO",
-   "data": "2026-12-15",
-   "volume_m3": 2797480,
-   "volume_pct": 67.6373
+   "data": "2026-12-22",
+   "volume_m3": 2736080,
+   "volume_pct": 66.1528
   },
   {
    "nome": "RIACHO DA CRUZ II",
-   "data": "2026-12-15",
-   "volume_m3": 7187736,
-   "volume_pct": 74.8395
+   "data": "2026-12-22",
+   "volume_m3": 7112424,
+   "volume_pct": 74.0554
   },
   {
    "nome": "RIACHO DA VOLTA",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 262949,
    "volume_pct": 28.4188
   },
   {
    "nome": "RIO DA PEDRA",
-   "data": "2026-12-15",
-   "volume_m3": 2415006,
-   "volume_pct": 17.7545
+   "data": "2026-12-22",
+   "volume_m3": 2364794,
+   "volume_pct": 17.3854
   },
   {
    "nome": "RODEADOR",
-   "data": "2026-12-15",
-   "volume_m3": 15211558,
-   "volume_pct": 71.0693
+   "data": "2026-12-22",
+   "volume_m3": 14910993,
+   "volume_pct": 69.665
   },
   {
    "nome": "SABUGI",
-   "data": "2026-12-15",
-   "volume_m3": 2671158,
-   "volume_pct": 4.3188
+   "data": "2026-12-22",
+   "volume_m3": 2574065,
+   "volume_pct": 4.1618
   },
   {
    "nome": "SANTA CRUZ DO APODI",
-   "data": "2026-12-15",
-   "volume_m3": 381327300,
-   "volume_pct": 63.5851
+   "data": "2026-12-22",
+   "volume_m3": 377938850,
+   "volume_pct": 63.0201
   },
   {
    "nome": "SANTA CRUZ DO TRAIRI",
-   "data": "2026-12-15",
-   "volume_m3": 2257535,
-   "volume_pct": 43.7613
+   "data": "2026-12-22",
+   "volume_m3": 2211879,
+   "volume_pct": 42.8763
   },
   {
    "nome": "SANTO ANTONIO DE CARAUBAS",
-   "data": "2026-12-15",
-   "volume_m3": 429335,
-   "volume_pct": 5.0285
+   "data": "2026-12-22",
+   "volume_m3": 406503,
+   "volume_pct": 4.761
   },
   {
    "nome": "SAO GONCALO",
-   "data": "2026-12-15",
-   "volume_m3": 215871,
-   "volume_pct": 5.735
+   "data": "2026-12-22",
+   "volume_m3": 199610,
+   "volume_pct": 5.303
   },
   {
    "nome": "SOSSEGO",
-   "data": "2026-12-15",
-   "volume_m3": 1459737,
-   "volume_pct": 62.1165
+   "data": "2026-12-22",
+   "volume_m3": 1413282,
+   "volume_pct": 60.1397
   },
   {
    "nome": "TABATINGA",
-   "data": "2026-12-15",
-   "volume_m3": 9324392,
-   "volume_pct": 10.3794
+   "data": "2026-12-22",
+   "volume_m3": 9100044,
+   "volume_pct": 10.1297
   },
   {
    "nome": "TESOURA",
-   "data": "2026-12-15",
-   "volume_m3": 2242233,
-   "volume_pct": 57.0398
+   "data": "2026-12-22",
+   "volume_m3": 2184000,
+   "volume_pct": 55.5584
   },
   {
    "nome": "TOTORO",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 91010,
    "volume_pct": 2.3088
   },
   {
    "nome": "TOURAO",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 4792167,
    "volume_pct": 60.0127
   },
   {
    "nome": "TRAIRI",
-   "data": "2026-12-15",
-   "volume_m3": 19908080,
-   "volume_pct": 56.5089
+   "data": "2026-12-22",
+   "volume_m3": 19632916,
+   "volume_pct": 55.7278
   },
   {
    "nome": "UMARI",
-   "data": "2026-12-15",
-   "volume_m3": 149546805,
-   "volume_pct": 51.0723
+   "data": "2026-12-22",
+   "volume_m3": 144680934,
+   "volume_pct": 49.4106
   },
   {
    "nome": "ZANGARELHAS",
-   "data": "2026-12-15",
+   "data": "2026-12-22",
    "volume_m3": 109063,
    "volume_pct": 1.3778
   }
